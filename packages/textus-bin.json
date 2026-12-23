@@ -1,6 +1,6 @@
 {
   "name": "textus-bin",
-  "version": "1.5.0-1",
-  "url": "https://github.com/CatVinci-Studio/Textus/releases/download/v1.5.0/textus-bin-1.5.0-1-x86_64.pkg.tar.zst",
-  "sha256": "6139f3eb380b09a25e42497893549ba86f1b6002fcacac3f2b8ea5dd2285b670"
+  "version": "1.5.1-1",
+  "url": "https://github.com/CatVinci-Studio/Textus/releases/download/v1.5.1/textus-bin-1.5.1-1-x86_64.pkg.tar.zst",
+  "sha256": "1764caa64c16e8a3ac5b7147fd2803b2ced322d5a2177cc57db88cb2630a54b0"
 }
